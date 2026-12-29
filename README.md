@@ -61,8 +61,14 @@ Everything tunable is a named setting near the top of `main.py`:
 - [DECISIONS-TRADEOFFS.md](DECISIONS-TRADEOFFS.md): the choices behind it.
 - [TESTING.md](TESTING.md): how it is checked.
 
-The Christmas scene is in
-[galactic-unicorn-xmas](https://github.com/oernster/galactic-unicorn-xmas).
+## Other scenes for the same board
+
+- **Christmas:** Santa dancing between twinkling trees while a sleigh flies over.
+  [Repo](https://github.com/oernster/galactic-unicorn-xmas) |
+  [site](https://ernster.dev/galactic-unicorn-xmas/)
+- **Easter:** a bunny hiding painted eggs, then chicks hatching from them.
+  [Repo](https://github.com/oernster/galactic-unicorn-easter) |
+  [site](https://ernster.dev/galactic-unicorn-easter/)
 
 ## Supporting the project
 
