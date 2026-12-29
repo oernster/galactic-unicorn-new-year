@@ -72,6 +72,9 @@ Everything tunable is a named setting near the top of `main.py`:
 - **Halloween:** a witch, hovering ghosts and laughing jack-o'-lanterns.
   [Repo](https://github.com/oernster/galactic-unicorn-halloween) |
   [site](https://ernster.dev/galactic-unicorn-halloween/)
+- **Valentine's Day:** Cupid, a beating heart and two lovebirds.
+  [Repo](https://github.com/oernster/galactic-unicorn-valentine) |
+  [site](https://ernster.dev/galactic-unicorn-valentine/)
 
 ## Supporting the project
 
